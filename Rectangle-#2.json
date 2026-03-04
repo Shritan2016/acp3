@@ -1,0 +1,391 @@
+{
+	"info": {
+		"width": 640,
+		"height": 480,
+		"about": "Image data with multi-layers. Can be opened using miniPaint - https://github.com/viliusle/miniPaint",
+		"date": "2026-03-04",
+		"version": "4.14.2",
+		"layer_active": 10,
+		"guides": []
+	},
+	"user_fonts": {},
+	"layers": [
+		{
+			"id": 1,
+			"parent_id": 0,
+			"name": "Rectangle #2",
+			"type": "rectangle",
+			"link": null,
+			"x": 8,
+			"y": 17,
+			"width": 621,
+			"width_original": null,
+			"height": 61,
+			"height_original": null,
+			"visible": true,
+			"is_vector": true,
+			"hide_selection_if_active": false,
+			"opacity": 100,
+			"order": 1,
+			"composition": "source-over",
+			"rotate": 0,
+			"data": null,
+			"params": {
+				"border_size": 4,
+				"border": true,
+				"fill": true,
+				"border_color": "#555555",
+				"fill_color": "#aaaaaa",
+				"radius": 0,
+				"square": false
+			},
+			"status": null,
+			"color": null,
+			"filters": [],
+			"render_function": [
+				"rectangle",
+				"render"
+			]
+		},
+		{
+			"id": 3,
+			"parent_id": 0,
+			"name": "Rectangle #3",
+			"type": "rectangle",
+			"link": null,
+			"x": 8,
+			"y": 17,
+			"width": 621,
+			"width_original": null,
+			"height": 61,
+			"height_original": null,
+			"visible": true,
+			"is_vector": true,
+			"hide_selection_if_active": false,
+			"opacity": 100,
+			"order": 3,
+			"composition": "source-over",
+			"rotate": 0,
+			"data": null,
+			"params": {
+				"border_size": 4,
+				"border": true,
+				"fill": true,
+				"border_color": "#555555",
+				"fill_color": "#fc0c0c",
+				"radius": 0,
+				"square": false
+			},
+			"status": null,
+			"color": null,
+			"filters": [],
+			"render_function": [
+				"rectangle",
+				"render"
+			]
+		},
+		{
+			"id": 4,
+			"parent_id": 0,
+			"name": "Rectangle #4",
+			"type": "rectangle",
+			"link": null,
+			"x": 8,
+			"y": 93,
+			"width": 392,
+			"width_original": null,
+			"height": 305,
+			"height_original": null,
+			"visible": true,
+			"is_vector": true,
+			"hide_selection_if_active": false,
+			"opacity": 100,
+			"order": 4,
+			"composition": "source-over",
+			"rotate": 0,
+			"data": null,
+			"params": {
+				"border_size": 4,
+				"border": true,
+				"fill": true,
+				"border_color": "#555555",
+				"fill_color": "#0c0cf9",
+				"radius": 0,
+				"square": false
+			},
+			"status": null,
+			"color": null,
+			"filters": [],
+			"render_function": [
+				"rectangle",
+				"render"
+			]
+		},
+		{
+			"id": 5,
+			"parent_id": 0,
+			"name": "Rectangle #5",
+			"type": "rectangle",
+			"link": null,
+			"x": 410,
+			"y": 99,
+			"width": 219,
+			"width_original": null,
+			"height": 299,
+			"height_original": null,
+			"visible": true,
+			"is_vector": true,
+			"hide_selection_if_active": false,
+			"opacity": 100,
+			"order": 5,
+			"composition": "source-over",
+			"rotate": 0,
+			"data": null,
+			"params": {
+				"border_size": 4,
+				"border": true,
+				"fill": true,
+				"border_color": "#555555",
+				"fill_color": "#8c8c93",
+				"radius": 0,
+				"square": false
+			},
+			"status": null,
+			"color": null,
+			"filters": [],
+			"render_function": [
+				"rectangle",
+				"render"
+			]
+		},
+		{
+			"id": 6,
+			"parent_id": 0,
+			"name": "Rectangle #6",
+			"type": "rectangle",
+			"link": null,
+			"x": 8,
+			"y": 411,
+			"width": 621,
+			"width_original": null,
+			"height": 57,
+			"height_original": null,
+			"visible": true,
+			"is_vector": true,
+			"hide_selection_if_active": false,
+			"opacity": 100,
+			"order": 6,
+			"composition": "source-over",
+			"rotate": 0,
+			"data": null,
+			"params": {
+				"border_size": 4,
+				"border": true,
+				"fill": true,
+				"border_color": "#555555",
+				"fill_color": "#ff2007",
+				"radius": 0,
+				"square": false
+			},
+			"status": null,
+			"color": null,
+			"filters": [],
+			"render_function": [
+				"rectangle",
+				"render"
+			]
+		},
+		{
+			"id": 7,
+			"parent_id": 0,
+			"name": "Text #7",
+			"type": "text",
+			"link": null,
+			"x": 129.94444444444466,
+			"y": 37.666666666666835,
+			"width": 168,
+			"width_original": null,
+			"height": 28,
+			"height_original": null,
+			"visible": true,
+			"is_vector": true,
+			"hide_selection_if_active": false,
+			"opacity": 100,
+			"order": 7,
+			"composition": "source-over",
+			"rotate": 0,
+			"data": [
+				[
+					{
+						"text": "MAIN HEADLINES",
+						"meta": {
+							"family": "PT Serif",
+							"size": 20,
+							"fill_color": "#000700"
+						}
+					}
+				]
+			],
+			"params": {
+				"boundary": "dynamic",
+				"kerning": "metrics",
+				"text_direction": "ltr",
+				"wrap_direction": "ttb",
+				"halign": "left",
+				"valign": "top",
+				"wrap": "letter"
+			},
+			"status": null,
+			"color": "#008000",
+			"filters": [],
+			"render_function": [
+				"text",
+				"render"
+			]
+		},
+		{
+			"id": 8,
+			"parent_id": 0,
+			"name": "Text #8",
+			"type": "text",
+			"link": null,
+			"x": 71.05555555555578,
+			"y": 217.22222222222234,
+			"width": 313,
+			"width_original": null,
+			"height": 107,
+			"height_original": null,
+			"visible": true,
+			"is_vector": true,
+			"hide_selection_if_active": false,
+			"opacity": 100,
+			"order": 8,
+			"composition": "source-over",
+			"rotate": 0,
+			"data": [
+				[
+					{
+						"meta": {
+							"family": "PT Serif",
+							"size": 40,
+							"fill_color": "#000700",
+							"bold": true
+						},
+						"text": "RECOMMENDED FOR YOU"
+					}
+				]
+			],
+			"params": {
+				"boundary": "box",
+				"kerning": "metrics",
+				"text_direction": "ltr",
+				"wrap_direction": "ttb",
+				"halign": "left",
+				"valign": "top",
+				"wrap": "letter"
+			},
+			"status": null,
+			"color": "#008000",
+			"filters": [],
+			"render_function": [
+				"text",
+				"render"
+			]
+		},
+		{
+			"id": 9,
+			"parent_id": 0,
+			"name": "Text #9",
+			"type": "text",
+			"link": null,
+			"x": 155.5000000000002,
+			"y": 417,
+			"width": 388,
+			"width_original": null,
+			"height": 54,
+			"height_original": null,
+			"visible": true,
+			"is_vector": true,
+			"hide_selection_if_active": false,
+			"opacity": 100,
+			"order": 9,
+			"composition": "source-over",
+			"rotate": 0,
+			"data": [
+				[
+					{
+						"text": "TODAY'S HEADLINES",
+						"meta": {
+							"family": "PT Serif",
+							"fill_color": "#000700"
+						}
+					}
+				]
+			],
+			"params": {
+				"boundary": "dynamic",
+				"kerning": "metrics",
+				"text_direction": "ltr",
+				"wrap_direction": "ttb",
+				"halign": "left",
+				"valign": "top",
+				"wrap": "letter"
+			},
+			"status": null,
+			"color": "#008000",
+			"filters": [],
+			"render_function": [
+				"text",
+				"render"
+			]
+		},
+		{
+			"id": 10,
+			"parent_id": 0,
+			"name": "Text #10",
+			"type": "text",
+			"link": null,
+			"x": 454.38888888888897,
+			"y": 204.66666666666677,
+			"width": 126,
+			"width_original": null,
+			"height": 54,
+			"height_original": null,
+			"visible": true,
+			"is_vector": true,
+			"hide_selection_if_active": false,
+			"opacity": 100,
+			"order": 10,
+			"composition": "source-over",
+			"rotate": 0,
+			"data": [
+				[
+					{
+						"text": "IMAGE",
+						"meta": {
+							"family": "PT Serif",
+							"fill_color": "#000700"
+						}
+					}
+				]
+			],
+			"params": {
+				"boundary": "dynamic",
+				"kerning": "metrics",
+				"text_direction": "ltr",
+				"wrap_direction": "ttb",
+				"halign": "left",
+				"valign": "top",
+				"wrap": "letter"
+			},
+			"status": null,
+			"color": "#008000",
+			"filters": [],
+			"render_function": [
+				"text",
+				"render"
+			]
+		}
+	],
+	"data": []
+}
